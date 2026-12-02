@@ -5,3 +5,4 @@ vless://715a1a77-5c81-422e-ae37-8ace4474430a@xray-heroku-production-a430eb94.up.
 vless://4fbbe179-7f80-400d-bfaf-447f347057d4@141.11.237.95:25413?encryption=none&security=none&type=ws&path=%2F13a8f2f00fc95b62#vless-aclclouds-fr
 vless://ec5fb724-b6d9-4bec-8c4d-d11b34b29582@helper-api.liang-shuang.hostly.ninja:443?encryption=none&security=tls&sni=helper-api.liang-shuang.hostly.ninja&type=ws&host=helper-api.liang-shuang.hostly.ninja&path=%2F10e78da4ee23afde#vless-hostly-de
 vless://5bba2fec-d1a1-45a0-874e-444bbf398685@fr1.switched.cloud:25403?encryption=none&security=none&type=ws&host=fr1.switched.cloud&path=%2F7c73a8d5eac71fbf#vless-switched-fr
+vless://3d86d182-e5e3-4271-8717-b10e9fa74201@nl1.nodaroo.fun:25592?encryption=none&security=none&type=ws&host=nl1.nodaroo.fun&path=%2F5d7451ca94513c9c#vless-nodaroo-nl
