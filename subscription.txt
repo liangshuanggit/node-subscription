@@ -5,3 +5,4 @@ vless://715a1a77-5c81-422e-ae37-8ace4474430a@xray-heroku-production-a430eb94.up.
 vless://4fbbe179-7f80-400d-bfaf-447f347057d4@141.11.237.95:25413?encryption=none&security=none&type=ws&path=%2F13a8f2f00fc95b62#vless-aclclouds-法国
 vless://ec5fb724-b6d9-4bec-8c4d-d11b34b29582@helper-api.liang-shuang.hostly.ninja:443?encryption=none&security=tls&sni=helper-api.liang-shuang.hostly.ninja&type=ws&host=helper-api.liang-shuang.hostly.ninja&path=%2F10e78da4ee23afde#vless-hostly-德国
 vless://5bba2fec-d1a1-45a0-874e-444bbf398685@fr1.switched.cloud:25403?encryption=none&security=none&type=ws&host=fr1.switched.cloud&path=%2F7c73a8d5eac71fbf#vless-switched-法国
+vless://ec10b64b-b6c1-44fc-ab4a-f2c71cc07daf@xray-heroku-production-fa2d1bb8.up.railway.app:443?encryption=none&security=tls&sni=xray-heroku-production-fa2d1bb8.up.railway.app&type=ws&host=xray-heroku-production-fa2d1bb8.up.railway.app&path=%2FzCcWsbcRGMLa#vless-railway3-美国
